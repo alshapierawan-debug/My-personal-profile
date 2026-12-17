@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نموذج تعبئة السيرة الذاتية</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="page-wrapper">
+        <!-- ترويسة الصفحة -->
+        <header class="header-box">
+            <h1>السيرة الذاتية</h1>
+            <p class="role">املئي المربعات أدناه ببياناتك الشخصية والأكاديمية</p>
+        </header>
+
+        <form class="cv-form">
+            <!-- بطاقة البيانات الشخصية -->
+            <section class="card">
+                <h2 class="card-title">البيانات الشخصية</h2>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="fullname">الاسم الكامل:</label>
+                        <input type="text" id="fullname" placeholder="اكتبي اسمك الكامل هنا">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="major">التخصص / المسمى:</label>
+                        <input type="text" id="major" placeholder="مثال: طالبة أمن سيبراني">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">البريد الإلكتروني:</label>
+                        <input type="email" id="email" placeholder="example@email.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">رقم الهاتف:</label>
+                        <input type="tel" id="phone" placeholder="770000000">
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="city">المدينة / العنوان:</label>
+                        <input type="text" id="city" placeholder="مثال: صنعاء، اليمن">
+                    </div>
+                </div>
+            </section>
+
+            <!-- بطاقة النبذة الشخصية -->
+            <section class="card">
+                <h2 class="card-title">نبذة شخصية</h2>
+                <div class="form-group">
+                    <label for="about">اكتبي نبذة مختصرة عنك وعن طموحك:</label>
+                    <textarea id="about" rows="4" placeholder="اكتبي هنا نبذة قصيرة عنك..."></textarea>
+                </div>
+            </section>
+
+            <!-- بطاقة المؤهل العلمي -->
+            <section class="card">
+                <h2 class="card-title">المؤهل العلمي</h2>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="degree">الدرجة العلمية والتخصص:</label>
+                        <input type="text" id="degree" placeholder="مثال: بكالوريوس أمن سيبراني">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="university">الجامعة / الكلية:</label>
+                        <input type="text" id="university" placeholder="اسم الجامعة والكلية">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="edu-date">فترة الدراسة:</label>
+                        <input type="text" id="edu-date" placeholder="مثال: 2024 - الآن">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="gpa">المعدل (اختياري):</label>
+                        <input type="text" id="gpa" placeholder="مثال: ممتاز / 92%">
+                    </div>
+                </div>
+            </section>
+
+            <!-- بطاقة المهارات -->
+            <section class="card">
+                <h2 class="card-title">المهارات</h2>
+                <div class="form-group">
+                    <label for="skills">اكتبي مهاراتك (افصلي بينها بفاصلة أو كل مهارة في سطر):</label>
+                    <textarea id="skills" rows="3" placeholder="مثال: HTML, CSS, تصميم الواجهات, العمل ضمن فريق..."></textarea>
+                </div>
+            </section>
+
+            <!-- بطاقة المشاريع والدورات -->
+            <section class="card">
+                <h2 class="card-title">المشاريع والدورات</h2>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="project-name">اسم المشروع أو الدورة:</label>
+                        <input type="text" id="project-name" placeholder="مثال: تصميم موقع سيرة ذاتية">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="project-date">السنة:</label>
+                        <input type="text" id="project-date" placeholder="2026">
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="project-desc">وصف مختصر:</label>
+                        <textarea id="project-desc" rows="3" placeholder="اكتبي تفاصيل المشروع أو ما تعلمتيه في الدورة..."></textarea>
+                    </div>
+                </div>
+            </section>
+
+            <!-- بطاقة اللغات -->
+            <section class="card">
+                <h2 class="card-title">اللغات</h2>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="lang1">اللغة العربية:</label>
+                        <select id="lang1">
+                            <option value="native">اللغة الأم</option>
+                            <option value="excellent">ممتاز</option>
+                            <option value="good">جيد جداً</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="lang2">اللغة الإنجليزية:</label>
+                        <select id="lang2">
+                            <option value="beginner">مبتدئ</option>
+                            <option value="good">جيد</option>
+                            <option value="vgood" selected>جيد جداً</option>
+                            <option value="excellent">ممتاز</option>
+                        </select>
+                    </div>
+                </div>
+            </section>
+
+            <!-- أزرار التحكم -->
+            <div class="actions">
+                <button type="submit" class="btn-save">حفظ البيانات</button>
+                <button type="reset" class="btn-clear">مسح الحقول</button>
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>
